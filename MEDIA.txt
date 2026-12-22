@@ -1,0 +1,9 @@
+assets/images/full-face-po.jpg
+assets/images/full-face-przed.jpg
+assets/images/gabinet.jpg
+assets/images/pomadka.png
+assets/images/portret.jpg
+assets/images/usta.jpg
+assets/vendor/leaflet/images/marker-icon-2x.png
+assets/vendor/leaflet/images/marker-icon.png
+assets/vendor/leaflet/images/marker-shadow.png
