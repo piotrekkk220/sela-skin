@@ -26,6 +26,12 @@ One [service array](inc/content/services.php) generates both the tabs and their 
 | --- | --- |
 | ![Sela Skin desktop](docs/desktop.jpg) | <img src="docs/mobile.jpg" width="220" alt="Sela Skin mobile"> |
 
+## Technical SEO
+
+The [metadata module](inc/seo/metadata.php) generates a Polish title and description, a canonical URL, an Open Graph preview and JSON-LD. The sitemap lists the treatment directory at its single public URL.
+
+Indexing is enabled by default and respects WordPress reading settings. For a public demo with fictional details, disable indexing in **Appearance → Customize → Site Identity**. Check the robots tag and `/wp-sitemap.xml` after switching modes.
+
 ## Performance
 
 - [ ] Lighthouse — add a dated screenshot with the URL and device profile.
