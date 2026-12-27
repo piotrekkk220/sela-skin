@@ -8,8 +8,10 @@ return [
         'description' =>
             'Omów z nami kształt, proporcje i efekt, na którym Ci zależy. Na konsultacji dobieramy zakres zabiegu do Twojej anatomii.',
         'items' => ['Wypełnienie ust 0,5 ml', 'Wypełnienie ust 1 ml'],
-        'image' => 'usta.jpg',
-        'alt' => 'Modelowanie ust w gabinecie Sela Skin',
+        'image' => 'usta-720.webp',
+        'width' => 720,
+        'height' => 1080,
+        'alt' => 'Zbliżenie ust w różowym makijażu',
     ],
     'twarz' => [
         'label' => 'Twarz i skóra',
@@ -17,8 +19,10 @@ return [
         'description' =>
             'Dobieramy zabieg po rozmowie o kondycji skóry i Twoich oczekiwaniach. W ofercie są zabiegi regeneracyjne, modelowanie twarzy i radiofrekwencja mikroigłowa.',
         'items' => ['Radiofrekwencja mikroigłowa', 'Wolumetria Full Face'],
-        'image' => 'gabinet.jpg',
-        'alt' => 'Konsultacja w Sela Skin',
+        'image' => 'gabinet-920.webp',
+        'width' => 920,
+        'height' => 1380,
+        'alt' => 'Pielęgnacja twarzy w gabinecie',
     ],
     'cialo' => [
         'label' => 'Ciało i technologie',
@@ -35,7 +39,9 @@ return [
         'description' =>
             'Jeśli to Twoja pierwsza wizyta, wybierz konsultację przed zabiegiem. Porozmawiamy o oczekiwaniach, omówimy możliwe opcje i odpowiemy na pytania.',
         'items' => ['Konsultacja przed zabiegiem', 'Konsultacja po zabiegu'],
-        'image' => 'portret.jpg',
-        'alt' => 'Anna Rosa w gabinecie Sela Skin',
+        'image' => 'portret-1000.webp',
+        'width' => 1000,
+        'height' => 563,
+        'alt' => 'Nakładanie maseczki na twarz',
     ],
 ];

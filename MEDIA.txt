@@ -7,3 +7,13 @@ assets/images/usta.jpg
 assets/vendor/leaflet/images/marker-icon-2x.png
 assets/vendor/leaflet/images/marker-icon.png
 assets/vendor/leaflet/images/marker-shadow.png
+assets/images/full-face-przed-920.webp
+assets/images/gabinet-920.webp
+assets/images/pielegnacja-1100.webp
+assets/images/pielegnacja-480.webp
+assets/images/pielegnacja-768.webp
+assets/images/pielegnacja.jpg
+assets/images/pomadka-120.webp
+assets/images/portret-1000.webp
+assets/images/portret-160.webp
+assets/images/usta-720.webp

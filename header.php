@@ -17,7 +17,7 @@
         </a>
         <nav class="desktop-nav" aria-label="Menu główne">
             <a href="#oferta">Zabiegi</a>
-            <a href="#efekty">Efekty</a>
+            <a href="#efekty">Inspiracje</a>
             <a href="#gabinet">O nas</a>
             <a href="#szkolenia">Szkolenia</a>
             <a href="#kontakt">Kontakt</a>
@@ -42,7 +42,7 @@
             <summary>Menu <span aria-hidden="true"></span></summary>
             <nav aria-label="Menu główne">
                 <a href="#oferta">Zabiegi</a>
-                <a href="#efekty">Efekty</a>
+                <a href="#efekty">Inspiracje</a>
                 <a href="#gabinet">O nas</a>
                 <a href="#szkolenia">Szkolenia</a>
                 <a href="#kontakt">Kontakt</a>

@@ -32,16 +32,19 @@
         <div class="hero-visual">
             <div class="hero-media">
                 <img
-                    src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/gabinet.jpg"
-                    width="1088"
-                    height="2057"
+                    src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/pielegnacja-1100.webp" width="1100" height="1653"
+                    srcset="<?php echo esc_url(get_theme_file_uri('assets/images/pielegnacja-480.webp')); ?> 480w,
+                            <?php echo esc_url(get_theme_file_uri('assets/images/pielegnacja-768.webp')); ?> 768w,
+                            <?php echo esc_url(get_theme_file_uri('assets/images/pielegnacja-1100.webp')); ?> 1100w"
+                    sizes="(max-width: 650px) 100vw, 50vw"
+                    loading="eager"
                     fetchpriority="high"
-                    alt="Kosmetolożka w gabinecie Sela Skin"
+                    alt="Portret kobiety w delikatnym makijażu"
                 />
             </div>
             <a class="hero-studio" href="#gabinet">
-                <img src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/portret.jpg" width="1000" height="643" alt="" />
-                <span>Anna Rosa<small>Poznaj gabinet</small></span><svg
+                <img src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/portret-160.webp" width="160" height="90" fetchpriority="low" alt="" />
+                <span>Sela Skin<small>Poznaj gabinet</small></span><svg
                     class="link-icon"
                     aria-hidden="true"
                     focusable="false"

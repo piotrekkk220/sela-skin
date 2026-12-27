@@ -1,4 +1,4 @@
-// Enhance the Milagro-style links as a keyboard-operable tab list.
+// Keep the service tabs in sync with keyboard navigation and deep links.
 const services = document.querySelector('[data-services]');
 const tabs = Array.from(services.querySelectorAll('[data-service-tab]'));
 const panels = Array.from(services.querySelectorAll('[data-service-panel]'));
@@ -43,7 +43,7 @@ tabs.forEach((tab, index) => {
 
     event.preventDefault();
     selectService(index);
-    if (serviceFromHash() >= 0) history.replaceState(history.state, '', tab.hash);
+    history.replaceState(history.state, '', tab.hash);
   });
 
   tab.addEventListener('keydown', (event) => {
@@ -67,7 +67,7 @@ const range = comparison.querySelector('input');
 
 function updateDivider() {
   comparison.style.setProperty('--position', range.value + '%');
-  range.setAttribute('aria-valuetext', 'Przed: ' + range.value + '%, po: ' + (100 - range.value) + '%');
+  range.setAttribute('aria-valuetext', 'Czerń i biel: ' + range.value + '%, kolor: ' + (100 - range.value) + '%');
 }
 
 range.addEventListener('input', updateDivider);

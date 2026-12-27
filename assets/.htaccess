@@ -1,0 +1,4 @@
+<FilesMatch "\.(css|js|woff2|webp|jpg|jpeg|png|svg|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+

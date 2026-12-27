@@ -29,14 +29,15 @@
         <?php endforeach; ?>
     </div>
     <?php foreach ($services as $key => $service): ?>
-        <article class="service-panel<?php echo $service['image'] ? '' : ' service-panel--no-media'; ?>"
+        <div class="service-panel<?php echo $service['image'] ? '' : ' service-panel--no-media'; ?>"
             id="oferta-<?php echo esc_attr($key); ?>" data-service-panel>
             <?php if ($service['image']): ?>
                 <figure class="service-media service-media--<?php echo esc_attr($key); ?>">
                     <img src="<?php echo esc_url(
                         get_theme_file_uri('assets/images/' . $service['image']),
                     ); ?>"
-                        alt="<?php echo esc_attr($service['alt']); ?>" loading="lazy" decoding="async">
+                        width="<?php echo (int) $service['width']; ?>" height="<?php echo (int) $service['height']; ?>"
+                          alt="<?php echo esc_attr($service['alt']); ?>" loading="lazy" decoding="async">
                 </figure>
             <?php endif; ?>
             <div class="service-copy">
@@ -66,6 +67,6 @@
                     <rect x="3.5" y="5.5" width="17" height="15" rx="1.5"></rect>
                     <path d="M7.5 3.5v4m9-4v4M3.5 10h17m-11 5.2 1.8 1.8 3.6-3.6"></path></svg></a>
             </div>
-        </article>
+        </div>
     <?php endforeach; ?>
 </section>

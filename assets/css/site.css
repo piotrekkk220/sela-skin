@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Source Serif';
-  src: url('../fonts/SourceSerif4Variable-Roman.ttf.woff2') format('woff2');
+  src: url('../fonts/pl-SourceSerif4Variable-Roman.ttf.woff2') format('woff2');
   font-style: normal;
   font-weight: 200 900;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: 'Source Serif';
-  src: url('../fonts/SourceSerif4Variable-Italic.ttf.woff2') format('woff2');
+  src: url('../fonts/pl-SourceSerif4Variable-Italic.ttf.woff2') format('woff2');
   font-style: italic;
   font-weight: 200 900;
   font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: 'Instrument Sans';
-  src: url('../fonts/InstrumentSans-VariableFont_wdth,wght.woff2') format('woff2');
+  src: url('../fonts/pl-InstrumentSans-VariableFont_wdth,wght.woff2') format('woff2');
   font-weight: 400 700;
   font-display: swap;
 }
@@ -315,7 +315,7 @@ p {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 55% 34%;
+  object-position: 55% 14%;
 }
 .hero-studio {
   position: absolute;
@@ -497,6 +497,7 @@ p {
   object-position: 50% 56%;
 }
 .comparison-before {
+  filter: grayscale(1);
   clip-path: inset(0 calc(100% - var(--position)) 0 0);
 }
 .compare-label {
@@ -580,7 +581,7 @@ p {
   height: auto;
   aspect-ratio: 0.94;
   object-fit: cover;
-  object-position: 55% 34%;
+  object-position: 55% 14%;
 }
 .studio-gallery__portrait,
 .studio-gallery__detail {
@@ -959,7 +960,7 @@ p {
     border-radius: 0;
   }
   .hero-media img {
-    object-position: center 31%;
+    object-position: center 15%;
   }
   .hero-studio {
     right: var(--gutter);

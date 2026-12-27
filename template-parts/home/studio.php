@@ -2,27 +2,21 @@
     <figure class="studio-gallery">
         <img
             class="studio-gallery__main"
-            src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/gabinet.jpg"
-            width="1088"
-            height="2057"
-            alt="Kosmetolożka w gabinecie"
+            src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/gabinet-920.webp" width="920" height="1380"
+            alt="Zabieg pielęgnacyjny twarzy"
             loading="lazy"
             decoding="async"
         />
         <img
             class="studio-gallery__portrait"
-            src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/portret.jpg"
-            width="1000"
-            height="643"
+            src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/portret-1000.webp" width="1000" height="563"
             alt=""
             loading="lazy"
             decoding="async"
         />
         <img
             class="studio-gallery__detail"
-            src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/usta.jpg"
-            width="1203"
-            height="676"
+            src="<?php echo esc_url(get_theme_file_uri('assets')); ?>/images/usta-720.webp" width="720" height="1080"
             alt=""
             loading="lazy"
             decoding="async"
@@ -30,9 +24,9 @@
     </figure>
     <div>
         <h2 id="studio-title" data-slide-in="right">Poznaj <em>Sela Skin.</em></h2>
-        <h3 data-slide-in="up">Anna Rosa i zespół</h3>
+        <h3 data-slide-in="up">Jak pracujemy</h3>
         <p data-slide-in="up" data-slide-delay="80">
-            Jestem kosmetologiem. W Sela Skin w Opolu wraz z zespołem zajmuję się kosmetologią medyczną,
+            W Sela Skin w Opolu zajmujemy się kosmetologią medyczną,
             modelowaniem ust i zabiegami na ciało. Wizytę zaczynamy od rozmowy o tym, czego potrzebujesz i
             jakiego efektu oczekujesz.
         </p>
