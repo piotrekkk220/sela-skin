@@ -4,7 +4,9 @@ A clinic concept with a treatment directory and an interactive before-and-after 
 
 ## Live demo
 
-[Open in LocalWP](http://bbestetic.local/) · Requires the matching local site. The screenshots below work directly on GitHub.
+[Open the public demo](https://zevoristudio.pl/realizacje/studio-rys/) · [Screenshots](#screenshots)
+
+Try the treatment tabs and drag the comparison handle.
 
 ## Technologies
 
@@ -34,8 +36,14 @@ Indexing is enabled by default and respects WordPress reading settings. For a pu
 
 ## Performance
 
-- [ ] Lighthouse — add a dated screenshot with the URL and device profile.
-- [ ] PageSpeed Insights — add the measurement date, public URL and mobile and desktop screenshots.
+Lighthouse 13.9.1 · 27 December 2026 · [Public demo](https://zevoristudio.pl/realizacje/studio-rys/)
+
+| Device | Performance | Accessibility | Best practices | SEO | LCP | CLS | PageSpeed performance |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mobile | 96 | 100 | 100 | 66 | 2.2 s | 0 | [98/100](https://pagespeed.web.dev/analysis/https-zevoristudio-pl-realizacje-studio-rys/t6853lvvayxhn0ylyn6ywl?form_factor=mobile) |
+| Desktop | 99 | 100 | 100 | 66 | 0.8 s | 0.011 | [100/100](https://pagespeed.web.dev/analysis/https-zevoristudio-pl-realizacje-studio-rys/t6853lvvayxhn0ylyn6ywl?form_factor=desktop) |
+
+The last column links to separate Google PageSpeed Insights lab runs. All other columns come from one Lighthouse CLI run per device profile. The demo uses `noindex`, which affects the SEO score. These measurements describe the demo homepage and can vary between runs.
 
 ## Installation
 
