@@ -4,7 +4,7 @@ A clinic concept with a treatment directory and an interactive before-and-after 
 
 ## Live demo
 
-[Open the public demo](https://zevoristudio.pl/realizacje/studio-rys/) · [Screenshots](#screenshots)
+[Open the public demo](https://selaskin.zevoristudio.pl/) · [Screenshots](#screenshots)
 
 Try the treatment tabs and drag the comparison handle.
 
@@ -36,14 +36,23 @@ Indexing is enabled by default and respects WordPress reading settings. For a pu
 
 ## Performance
 
-Lighthouse 13.9.1 · 27 December 2026 · [Public demo](https://zevoristudio.pl/realizacje/studio-rys/)
+[Demo homepage](https://selaskin.zevoristudio.pl/) · 27 December 2026
 
-| Device | Performance | Accessibility | Best practices | SEO | LCP | CLS | PageSpeed performance |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Mobile | 96 | 100 | 100 | 66 | 2.2 s | 0 | [98/100](https://pagespeed.web.dev/analysis/https-zevoristudio-pl-realizacje-studio-rys/t6853lvvayxhn0ylyn6ywl?form_factor=mobile) |
-| Desktop | 99 | 100 | 100 | 66 | 0.8 s | 0.011 | [100/100](https://pagespeed.web.dev/analysis/https-zevoristudio-pl-realizacje-studio-rys/t6853lvvayxhn0ylyn6ywl?form_factor=desktop) |
+### Google PageSpeed Insights
 
-The last column links to separate Google PageSpeed Insights lab runs. All other columns come from one Lighthouse CLI run per device profile. The demo uses `noindex`, which affects the SEO score. These measurements describe the demo homepage and can vary between runs.
+| Report | Performance | Accessibility | Best practices | SEO |
+| --- | ---: | ---: | ---: | ---: |
+| [Mobile](https://pagespeed.web.dev/analysis/https-selaskin-zevoristudio-pl/crx3zh87sydf5miy6t5xvx?form_factor=mobile) | 100 | 100 | 100 | 100 |
+| [Desktop](https://pagespeed.web.dev/analysis/https-selaskin-zevoristudio-pl/crx3zh87sydf5miy6t5xvx?form_factor=desktop) | 100 | 100 | 100 | 100 |
+
+### Lighthouse CLI 13.9.1
+
+| Device | Performance | Accessibility | Best practices | SEO | LCP | CLS |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mobile | 82 | 100 | 100 | 100 | 2.5 s | 0 |
+| Desktop | 98 | 100 | 100 | 100 | 0.5 s | 0.011 |
+
+Each tool measured the public homepage separately, one site at a time. These lab scores can vary with the test environment and network conditions.
 
 ## Installation
 
